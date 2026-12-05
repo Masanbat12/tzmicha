@@ -1,8 +1,10 @@
 # Tzmicha · צמיחה
 
-A bilingual (English / Hebrew) learn-to-invest site with a paper-money stock simulator, a trading lab (short selling, market vs. limit orders, stop loss) and interactive charts. Everything is in **one HTML file** (`index.html`), ready for GitHub Pages.
+A site for learning to invest, in English and Hebrew. It has a paper-money stock simulator, a trading lab (short selling, market vs. limit orders, stop loss) and interactive charts. The whole site is one file, `index.html`, and runs on GitHub Pages as is.
 
-**Language switching:** the button in the header (and in the welcome screen and Settings) switches the whole site between English (`dir="ltr"`) and Hebrew (`dir="rtl"`) instantly, without reloading. The choice is remembered in the browser. To open in a specific language, add `?lang=en` or `?lang=he` to the address. With no choice saved, the site follows the browser language. Progress is shared between the two languages.
+## Language
+
+The language button in the header, the welcome screen and Settings switches the site between English (`dir="ltr"`) and Hebrew (`dir="rtl"`) without a reload. The browser remembers the choice. To open the site in a set language, add `?lang=en` or `?lang=he` to the address. If nothing is saved yet, the site uses the browser's language. Your progress carries over when you switch.
 
 
 https://github.com/user-attachments/assets/89ef3449-c8d3-404a-8f6e-4b82478b4a0b
@@ -17,8 +19,8 @@ https://github.com/user-attachments/assets/f90335ff-a2ff-409f-b528-f62de8490e2d
 No API key is stored in the code. Each user pastes their own free key in **Settings → Price source**. It is saved only in that user's browser.
 
 - Get a key: sign up at <https://finnhub.io/register>, confirm your email, and copy the key from <https://finnhub.io/dashboard>.
-- With a key you get faster, steadier quotes plus company data (P/E, EPS, dividend yield, beta, market cap, 52-week range, margin, growth, ROE) with charts.
-- Without a key, prices and history come from Yahoo Finance through public CORS proxies. These can be slow or unavailable at times.
+- A key gives faster, steadier quotes and adds company data with charts: P/E, EPS, dividend yield, beta, market cap, 52-week range, margin, growth and ROE.
+- Without a key, prices and history come from Yahoo Finance through public CORS proxies, which are sometimes slow or down.
 - **Never commit your key to the repository.**
 
 ## External libraries and services
@@ -30,7 +32,7 @@ No API key is stored in the code. Each user pastes their own free key in **Setti
 
 ## Accessibility
 
-Built and tested against the Israeli Standard **IS 5568** (based on WCAG). The target is **WCAG 2.1 AA**, which also covers the WCAG 2.0 AA legal baseline.
+The site is built and tested against Israeli Standard IS 5568, which is based on WCAG. It targets WCAG 2.1 AA, which also covers the WCAG 2.0 AA level the law requires.
 
 - Automated: axe-core 4.14 (WCAG 2.0/2.1 A + AA + best practices) on every screen and dialog, in both languages. Result: 0 violations, also with high contrast and 150% text.
 - Manual: keyboard-only use, a skip link, a focus trap in dialogs with focus returned on close, reflow at 320px width with no horizontal scrolling, text alternatives for charts, and correct `lang`/`dir` handling.
