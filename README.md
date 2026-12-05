@@ -4,11 +4,13 @@ A bilingual (English / Hebrew) learn-to-invest site with a paper-money stock sim
 
 **Language switching:** the button in the header (and in the welcome screen and Settings) switches the whole site between English (`dir="ltr"`) and Hebrew (`dir="rtl"`) instantly, without reloading. The choice is remembered in the browser. To open in a specific language, add `?lang=en` or `?lang=he` to the address. With no choice saved, the site follows the browser language. Progress is shared between the two languages.
 
-## Publish on GitHub Pages
 
-1. Create a new repository (for example `tzmicha`) and upload `index.html`, `README.md` and `.nojekyll`.
-2. Go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and press **Save**.
-3. After a minute or two the site is live at `https://<your-username>.github.io/tzmicha/`. Hebrew link: `…/tzmicha/?lang=he`.
+https://github.com/user-attachments/assets/89ef3449-c8d3-404a-8f6e-4b82478b4a0b
+
+https://github.com/user-attachments/assets/f90335ff-a2ff-409f-b528-f62de8490e2d
+
+
+
 
 ## Finnhub API key (optional)
 
